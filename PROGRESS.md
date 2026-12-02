@@ -6,7 +6,7 @@
 
 - **Day**: 03 — RAG Eval Harness
 - **시작일**: 2026-11-10
-- **지금까지**: 개념 이해 완료 (골든셋 · 검색 평가 Hit rate@k · LLM judge). 다음: 미니 골든셋 5문항 작성 → 구현
+- **지금까지**: 개념 이해 완료 (골든셋 · 검색 평가 Hit rate@k · LLM judge). 골든셋 5문항 설계 학습 이해 완료 (2026-12-02). 다음: 03-rag-eval-harness 구현 (골든셋 JSONL → 검색 평가 → LLM judge)
 
 ## 완료한 Day
 
