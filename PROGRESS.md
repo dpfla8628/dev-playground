@@ -4,9 +4,13 @@
 
 ## 현재 학습 중
 
-- **Day**: 03 — RAG Eval Harness
-- **시작일**: 2026-11-10
-- **지금까지**: 개념 이해 완료 (골든셋 · 검색 평가 Hit rate@k · LLM judge). 골든셋 5문항 설계 학습 이해 완료 (2026-12-02). 검색 평가(Hit rate@k) 학습 이해 완료 (2026-12-02). Day 03 단계 1 이해 완료 (2026-12-04, 개요: RAG · 청크와 검색 · 골든셋과 Hit rate). Day 03 단계 2 이해 완료 (2026-12-04, 심화: 가까움 점수 · size/overlap · 채점 반복문). 다음: Day 03 단계 3 (마무리 · LLM judge · 회귀 게이트)
+- **Day**: 04 — Hybrid Search & Rerank Ablation
+- **시작일**: 2026-12-05
+- **지금까지**: 시작 전. 다음: Day 04 단계 1 (개요)
+
+## 개념 학습만 마친 Day (코드 미구현)
+
+- **Day 03 — RAG Eval Harness**: 단계 1~3 이해 완료 (2026-12-04; 개요 · 심화 · 마무리: RAG, 청크와 검색, 골든셋과 Hit rate, 가까움 점수, size/overlap, 채점 반복문, LLM judge, 회귀 게이트). 03-rag-eval-harness 코드는 아직 없음 → 완료 표에는 올리지 않음.
 
 ## 완료한 Day
 
